@@ -6,3 +6,6 @@ meter la coca para que la comida permanezca
 caliente y en ocasiones les toca comerse la
 comida fría, ya que hay lugares en los cuales
 no hay donde calentarla.
+en nuestro bolso podran meter hasta dos cocas ya 
+que a la mayoria de las personas les gusta separar el
+"
